@@ -1,0 +1,16 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Zips y builds
+*.zip
+/dist/
+build/
+
+# Dependencias
+node_modules/
+vendor/
