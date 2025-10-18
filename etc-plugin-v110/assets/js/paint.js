@@ -25,7 +25,6 @@
           <div><strong>Gallons Needed:</strong> ${ETC.round(gallons)}</div>
           <div><strong>With 10% Extra:</strong> ${ETC.round(gallons_waste)} gal</div>
         </div>
-        <div class="etc-small" style="margin-top:.5rem">Coverage values are estimates and vary by surface texture and product.</div>
       </div>`
     );
   }
