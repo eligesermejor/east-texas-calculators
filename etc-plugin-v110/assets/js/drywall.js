@@ -38,7 +38,6 @@
           <div><strong>Screws (approx):</strong> ${screwsTotal}</div>
           <div><strong>Joint Compound (approx):</strong> ${ETC.round(compoundGallons)} gal</div>
         </div>
-        <div class="etc-small" style="margin-top:.5rem">Estimates for planning only. Check local code and product specs.</div>
       </div>`
     );
   }

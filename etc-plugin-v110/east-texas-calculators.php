@@ -2,15 +2,15 @@
 /**
  * Plugin Name: East Texas Calculators
  * Description: Modular calculators for construction and remodeling (Concrete + Rebar, Paint, Drywall). Shortcodes: [etc_concrete], [etc_paint], [etc_drywall]
- * Version: 1.1.0
- * Author: ETC Team
+ * Version: 1.2.0
+ * Author: Top Rank Mission
  * License: GPL-2.0-or-later
  * Text Domain: etc
  */
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'ETC_VERSION', '1.1.0' );
+define( 'ETC_VERSION', '1.2.0' );
 define( 'ETC_PATH', plugin_dir_path( __FILE__ ) );
 define( 'ETC_URL', plugin_dir_url( __FILE__ ) );
 
